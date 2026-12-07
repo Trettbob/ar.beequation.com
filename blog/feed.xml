@@ -5,7 +5,27 @@
     <link>https://ar.beequation.com/blog/</link>
     <description>أخبار وأفكار رياضيات وأدلة جديدة من Beequation.</description>
     <language>ar</language>
-    <lastBuildDate>Mon, 12 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 09 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://ar.beequation.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ألغاز رياضيات للطلاب الذين ينهون العمل مبكرا: 6 بطاقات مع الحل</title>
+      <link>https://ar.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html?utm_source=rss</link>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+      <description>ستة ألغاز جمع وضرب بحسب المهارات المطلوبة، مع تعليمات للسبورة والبطاقات، ومساعدة وتوسّع لكل نشاط، وإجابات منفصلة للمعلم.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://ar.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>كيف تصبح أسرع في الحساب الذهني؟ طرق وتمارين للكبار</title>
+      <link>https://ar.beequation.com/learn/get-faster-at-mental-maths.html?utm_source=rss</link>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
+      <description>تعلّم اختيار طريقة مناسبة للجمع والضرب، وصحّح الأخطاء قبل قياس السرعة. أمثلة محلولة وتمارين بإجاباتها ولغز أعداد على شكل خلية نحل.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://ar.beequation.com/learn/get-faster-at-mental-maths.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
   </channel>
 </rss>
